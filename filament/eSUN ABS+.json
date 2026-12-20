@@ -1,0 +1,140 @@
+{
+	"close_fan_the_first_x_layers": [
+		"4"
+	],
+	"compatible_printers": [
+		"Kingroon KLP1 0.4 nozzle"
+	],
+	"fan_max_speed": [
+		"0",
+		"100",
+		"100",
+		"100",
+		"100",
+		"100"
+	],
+	"fan_min_speed": [
+		"0",
+		"100",
+		"100",
+		"100",
+		"100",
+		"100"
+	],
+	"filament_deretraction_speed": [
+		"25",
+		"nil",
+		"nil",
+		"nil",
+		"nil",
+		"nil"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard",
+		"Direct Drive High Flow",
+		"Direct Drive Extra High Flow",
+		"Bowden Standard",
+		"Bowden High Flow",
+		"Bowden Extra High Flow"
+	],
+	"filament_max_volumetric_speed": [
+		"17",
+		"21",
+		"40",
+		"12",
+		"21",
+		"30"
+	],
+	"filament_retraction_length": [
+		"0.8",
+		"nil",
+		"nil",
+		"nil",
+		"nil",
+		"nil"
+	],
+	"filament_retraction_minimum_travel": [
+		"1",
+		"nil",
+		"nil",
+		"nil",
+		"nil",
+		"nil"
+	],
+	"filament_retraction_speed": [
+		"30",
+		"nil",
+		"nil",
+		"nil",
+		"nil",
+		"nil"
+	],
+	"filament_settings_id": [
+		"eSUN ABS+"
+	],
+	"filament_vendor": [
+		"eSun"
+	],
+	"filament_wipe": [
+		"1",
+		"nil",
+		"nil",
+		"nil",
+		"nil",
+		"nil"
+	],
+	"filament_z_hop": [
+		"0.2",
+		"nil",
+		"nil",
+		"nil",
+		"nil",
+		"nil"
+	],
+	"filament_z_hop_types": [
+		"Normal Lift",
+		"nil",
+		"nil",
+		"nil",
+		"nil",
+		"nil"
+	],
+	"from": "User",
+	"full_fan_speed_layer": [
+		"5"
+	],
+	"hot_plate_temp": [
+		"95"
+	],
+	"hot_plate_temp_initial_layer": [
+		"95"
+	],
+	"inherits": "Generic ABS @System",
+	"name": "eSUN ABS+",
+	"nozzle_temperature": [
+		"250",
+		"260",
+		"260",
+		"260",
+		"260",
+		"260"
+	],
+	"nozzle_temperature_initial_layer": [
+		"255",
+		"260",
+		"260",
+		"260",
+		"260",
+		"260"
+	],
+	"overhang_fan_speed": [
+		"0"
+	],
+	"slow_down_layer_time": [
+		"8"
+	],
+	"temperature_vitrification": [
+		"100"
+	],
+	"version": "2.4.0.26"
+}

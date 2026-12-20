@@ -1,0 +1,18 @@
+{
+	"from": "Bundle",
+	"host_type": "moonraker",
+	"inherits": "Kingroon KLP1 0.4 nozzle",
+	"machine_max_junction_deviation": [
+		"0.01",
+		"0.01"
+	],
+	"name": "Kingroon KLP1 School - 1",
+	"printer_extruder_id": [
+		"1"
+	],
+	"printer_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"printer_settings_id": "Kingroon KLP1 School - 1",
+	"version": "2.4.0.4"
+}
