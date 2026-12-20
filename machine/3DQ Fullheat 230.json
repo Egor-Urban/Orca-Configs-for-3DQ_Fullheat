@@ -1,0 +1,21 @@
+{
+	"from": "User",
+	"host_type": "moonraker",
+	"inherits": "Kingroon KLP1 0.4 nozzle",
+	"name": "3DQ Fullheat 230",
+	"print_host": "http://172.18.233.100/",
+	"printable_area": [
+		"0x0",
+		"210x0",
+		"210x210",
+		"0x210"
+	],
+	"printer_extruder_id": [
+		"1"
+	],
+	"printer_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"printer_settings_id": "3DQ Fullheat 230",
+	"version": "2.4.0.4"
+}
