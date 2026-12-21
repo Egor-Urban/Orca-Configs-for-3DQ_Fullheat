@@ -5,6 +5,9 @@
 	"compatible_printers": [
 		"Kingroon KLP1 0.4 nozzle"
 	],
+	"fan_cooling_layer_time": [
+		"30"
+	],
 	"fan_max_speed": [
 		"30",
 		"100",
@@ -14,7 +17,7 @@
 		"100"
 	],
 	"fan_min_speed": [
-		"10",
+		"20",
 		"100",
 		"100",
 		"100",
@@ -39,6 +42,14 @@
 		"Bowden Standard",
 		"Bowden High Flow",
 		"Bowden Extra High Flow"
+	],
+	"filament_ironing_flow": [
+		"15%",
+		"nil",
+		"nil",
+		"nil",
+		"nil",
+		"nil"
 	],
 	"filament_max_volumetric_speed": [
 		"6",
@@ -95,7 +106,7 @@
 		"nil"
 	],
 	"filament_z_hop_types": [
-		"Normal Lift",
+		"Slope Lift",
 		"nil",
 		"nil",
 		"nil",
@@ -104,15 +115,18 @@
 	],
 	"from": "User",
 	"full_fan_speed_layer": [
-		"5"
+		"8"
 	],
 	"hot_plate_temp": [
-		"75"
+		"85"
 	],
 	"hot_plate_temp_initial_layer": [
-		"75"
+		"85"
 	],
 	"inherits": "Generic PLA @System",
+	"internal_bridge_fan_speed": [
+		"60"
+	],
 	"name": "PETG - School",
 	"nozzle_temperature": [
 		"240",
@@ -130,11 +144,30 @@
 		"220",
 		"220"
 	],
+	"nozzle_temperature_range_high": [
+		"250",
+		"240",
+		"240",
+		"240",
+		"240",
+		"240"
+	],
+	"nozzle_temperature_range_low": [
+		"220",
+		"190",
+		"190",
+		"190",
+		"190",
+		"190"
+	],
 	"overhang_fan_speed": [
 		"75"
 	],
 	"slow_down_layer_time": [
 		"8"
+	],
+	"slow_down_min_speed": [
+		"15"
 	],
 	"temperature_vitrification": [
 		"70"
